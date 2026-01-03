@@ -1,0 +1,586 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'sans-serif';
+}
+
+body {
+    background-image: url(Images/BG.jpg);
+    display: flex;
+    flex-direction: column;
+    background: #F6F6FB;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #0C1138;
+    font-size: 13px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+    transition: 1.5s;
+    font-size: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.main-footer {
+    position: relative;
+    height: 80px;
+    background-color: #FFA23C;
+    color: #4947A7;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    margin-top: 15px;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.logo img,
+footer img {
+    width: 100%;
+    max-width: 200px;
+    height: 50px;
+}
+
+.navbar a {
+    font-size: 20px;
+    color: #4947A7;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 30px;
+    transition: .15s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #0C1138;
+}
+
+.SchoolImage {
+    mask-image: linear-gradient(black, transparent);
+    -webkit-mask-image: linear-gradient(180deg, black 70%, transparent 100%);
+}
+
+.schoolname-box {
+    margin-top: 200px;
+    position: absolute;
+    background: rgba(255, 255, 255, 0.5);
+    width: 65%;
+    left: 100px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+}
+
+.schoolname-box img {
+    display: block;
+    width: 175px;
+    height: 175px;
+    object-fit: cover;
+    margin: 45px;
+    opacity: 1;
+}
+
+.schoolname-box h1 {
+    font-size: 65px;
+    text-align: left;
+
+}
+.school-table {
+    width: 80%;
+    margin: 20px auto;
+    padding: 0 5%;
+    border-collapse: collapse;
+}
+
+.school-table td:first-child {
+    width: 80%;
+    vertical-align: top;
+    padding: 20px;
+    border-radius: 10px;
+}
+.school-table td:last-child {
+    width: 20%;
+    vertical-align: top;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.schoolabout, .schoolinfo {
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.schoolabout h1 {
+    font-size: 45px;
+    margin-top: 10px;
+    color: #4947A7;
+    text-align: center;
+}
+.schoolabout p {
+    margin-top: 10px;
+    font-size: 15px;
+    text-align: left;
+}
+
+.info {
+    display: flex;
+    margin-top: 5px;
+    text-align: left;
+}
+
+.schoolinfo h1 {
+    margin-top: 10px;
+    color: #4947A7;
+    text-align: center;
+}
+
+.schoolinfo p {
+    margin-top: 10px;
+    color: #4947A7;
+    text-align: left;
+}
+
+.card-icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 1px;
+    margin-top: 7px;
+    align-items: center;
+}
+
+.background {
+    width: 100%;
+    height: 1000px;
+    background-image: url(Images/BG.jpg);
+}
+
+.courses-table {
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 80%;
+    animation: appear 0.5s ease-in-out;
+}
+
+.courses-table h1 {
+    font-size: 36px;
+    color: #4947A7;
+    margin-bottom: 20px;
+}
+
+.courses-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.courses-table th,
+.courses-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.courses-table th {
+    background-color: #FFA23C;
+    color: white;
+    font-weight: 600;
+}
+
+.courses-table tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.courses-table td {
+    color: #0C1138;
+}
+
+.loading-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #F6F6FB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    background: transparent;
+    border: 3px solid #0C1138;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 150px;
+    font-family: sans-serif;
+    font-size: 20px;
+    color: #FFA23C;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px #FFA23C;
+}
+.ring:before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    width: 100%;
+    height: 100%;
+    border: 3px solid transparent;
+    border-top: 3px solid #4947A7;
+    border-right: 3px solid #4947A7;
+    border-radius: 50%;
+    animation: animateCircle 2s linear infinite;
+}
+
+.more-btn {
+    padding: 5px 10px;
+    background-color: #4947A7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@keyframes animateCircle {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+span {
+    display: block;
+    position: absolute;
+    top: calc(50% - 2px);
+    left: 50%;
+    width: 50%;
+    height: 4px;
+    background: transparent;
+    transform-origin: left;
+    animation: animate 2s linear infinite;
+}
+
+span:before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #4947A7;
+    top: -6px;
+    right: -8px;
+    box-shadow: 0 0 20px #4947A7;
+}
+
+@keyframes animate {
+    0% {
+        transform: rotate(45deg);
+    }
+
+    100% {
+        transform: rotate(405deg);
+    }
+}
+
+@media (max-width: 1200px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .navbar a {
+        margin-left: 20px;
+        font-size: 18px;
+    }
+
+    .SchoolImage {
+        margin-top: 100px;
+    }
+
+    .schoolname-box {
+        margin-top: 200px;
+        position: absolute;
+        width: 65%;
+        left: 75px;
+        height: 200px;
+    }
+
+    .schoolname-box img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        margin: 45px;
+        opacity: 1;
+    }
+
+    .schoolname-box h1 {
+        font-size: 50px;
+        text-align: center;
+
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .schoolabout {
+        left: 10px;
+        margin-top: 60%;
+    }
+
+    .schoolabout p {
+        font-size: 18px;
+    }
+
+    .schoolabout h1 {
+        font-size: 24px;
+    }
+
+    .schoolinfo {
+        right: 10px;
+        width: 23%;
+        margin-top: 60%;
+    }
+
+    .info p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .schoolinfo h1 {
+        font-size: 20px;
+
+    }
+
+    .background {
+        height: 700px;
+    }
+
+    .courses-table {
+        width: 90%;
+    }
+
+    .courses-table h1 {
+        font-size: 30px;
+    }
+
+    .courses-table th,
+    .courses-table td {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .school-container {
+        flex-direction: column;
+    }
+    .header {
+        flex-direction: column;
+        padding: 10px 5%;
+    }
+
+    .navbar a {
+        margin-left: 15px;
+        font-size: 16px;
+        ;
+    }
+
+    .schoolname-box h1 {
+        font-size: 40px;
+    }
+
+    .schoolname-box {
+        width: 75%;
+        left: 26px;
+        margin-top: 150px;
+        height: auto;
+    }
+
+    .schoolname-box img {
+        width: 25%;
+        height: 25%;
+        margin: 20px;
+    }
+
+    .SchoolImage {
+        margin-top: 110px;
+    }
+
+    .schoolabout {
+        left: 10px;
+        margin-top: 70%;
+    }
+
+    .schoolabout p {
+        font-size: 12px;
+    }
+
+    .schoolabout h1 {
+        font-size: 12px;
+    }
+
+    .schoolinfo {
+        right: 10px;
+        width: 23%;
+        margin-top: 70%;
+    }
+
+    .info p {
+        font-size: 12px;
+    }
+
+    .schoolinfo h1 {
+        font-size: 12px;
+    }
+
+    .background {
+        height: 700px;
+    }
+
+    .courses-table {
+        width: 95%;
+    }
+
+    .courses-table h1 {
+        font-size: 24px;
+    }
+
+    .courses-table th,
+    .courses-table td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        padding: 10px 5%;
+    }
+
+    .navbar a {
+        margin-left: 10px;
+        font-size: 16px;
+    }
+
+    .schoolname-box h1 {
+        font-size: 20px;
+    }
+
+    .schoolname-box {
+        left: 32px;
+        margin-top: 130px;
+        height: auto;
+    }
+
+    .schoolname-box img {
+        width: 15%;
+        height: 15%;
+        margin: 15px;
+    }
+
+    .SchoolImage {
+        margin-top: 110px;
+    }
+
+    .schoolabout {
+        width: 96%;
+        margin-top: 80%;
+    }
+
+    .schoolabout p {
+        font-size: 12px;
+    }
+
+    .schoolabout h1 {
+        font-size: 12px;
+    }
+
+    .schoolinfo {
+        margin-top: 175%;
+        width: 96%;
+        left: 10px;
+        height: 20%;
+    }
+
+    .info p {
+        font-size: 12px;
+    }
+
+    .schoolinfo h1 {
+        font-size: 12px;
+    }
+
+    .background {
+        height: 700px;
+    }
+
+    .courses-table {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .courses-table h1 {
+        font-size: 20px;
+    }
+
+    .courses-table th,
+    .courses-table td {
+        padding: 5px;
+        font-size: 12px;
+    }
+
+}

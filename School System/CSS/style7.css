@@ -1,0 +1,361 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-image: url(Images/BG.jpg);
+    background-color: #F6F6FB;
+    color: #0C1138;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.header {
+    clear: both;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    transition: .3s;
+    font-size: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 24px;
+    opacity: 1;
+    width: 100%;
+    max-width: 175px;
+    height: 50px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 500px;
+    max-height: 80vh;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow-y: auto;
+    animation: appear 0.5s ease-in-out;
+}
+
+.modal-content {
+    padding: 20px;
+    border: 1px solid #888;
+    border-radius: 10px;
+    animation: appear 0.5s ease-in-out;
+}
+
+.modal-content h2 {
+    color: #4947A7;
+    text-align: center;
+}
+
+.modal-content label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+}
+
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="file"],
+.modal-content input[type="number"],
+.modal-content select {
+    /* Added select to the list */
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #0C1138;
+    border-radius: 5px;
+}
+
+.modal-content input[type="submit"] {
+    background-color: #FFA23C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto;
+}
+
+.modal-content input[type="submit"]:hover {
+    background-color: #0C1138;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.table-container {
+    width: 95%;
+    overflow-x: auto;
+    margin: 120px auto;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.school-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+    background-color: #f9f9f9;
+}
+
+.school-table th,
+.school-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.school-table th {
+    background-color: #FFA23C;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.school-table tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.school-table td {
+    color: #0C1138;
+}
+
+.school-table img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4947A7;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0C1138;
+}
+
+.loading-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #F6F6FB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+
+
+.sidenav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 250px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: -250px;
+    background-color: #FFA23C;
+    transition: 0.3s;
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.sidenav a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.sidenav a:hover {
+    background-color: #0C1138;
+    padding: 10px 20px;
+    transition: background-color 0.2s ease, padding 0.2s ease;
+}
+
+.nav-link.active {
+    background-color: #0C1138;
+    color: white;
+}
+
+.openbtn {
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #FFA23C;
+    color: white;
+    border: none;
+    padding: 10px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+}
+
+.main {
+    margin-left: 50px;
+    transition: margin-left 0.3s;
+    padding: 20px;
+    width: 100%;
+}
+
+.adddescription {
+    width: 100%;
+    height: 200px;
+    font-size: 14px;
+    padding: 10px;
+    text-align: justify;
+}
+
+.school-info {
+    display: flex;
+    align-items: center;
+}
+
+.school-logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.more-btn {
+    margin-top: 10px;
+}
+
+.courses-table {
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 80%;
+    animation: appear 0.5s ease-in-out;
+}
+
+.courses-table h1 {
+    font-size: 36px;
+    color: #4947A7;
+    margin-bottom: 20px;
+}
+
+.courses-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.courses-table th,
+.courses-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.courses-table th {
+    background-color: #FFA23C;
+    color: white;
+    font-weight: 600;
+}
+
+.courses-table tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.courses-table td {
+    color: #0C1138;
+}
+
+@media (max-width: 1200px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+
+    .school-table {
+        padding: 0 2%;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        font-size: 16px;
+    }
+
+    .modal-content input[type="text"],
+    .modal-content input[type="email"],
+    .modal-content input[type="file"] {
+        width: calc(100% - 15px);
+    }
+
+    .school-table {
+        font-size: 12px;
+    }
+
+    button {
+        padding: 5px 10px;
+    }
+}
